@@ -1,0 +1,26 @@
+{
+  "name": "cls",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/ghosh-saikat/Euphoria_tailwind#readme",
+  "bugs": {
+    "url": "https://github.com/ghosh-saikat/Euphoria_tailwind/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ghosh-saikat/Euphoria_tailwind.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tailwindcss -i ./src/style.css -o ./output/style.css --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "tailwindcss": "^4.2.2"
+  }
+}
